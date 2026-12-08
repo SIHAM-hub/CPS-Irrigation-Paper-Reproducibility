@@ -1,0 +1,10 @@
+case_id,parameter,delta,n_paired_states,scenario_flip_rate,mode_flip_rate,proposed_action_flip_rate,selected_action_flip_rate,mean_abs_score_change_agro,mean_abs_score_change_qos,mean_abs_score_change_qoi,mean_abs_score_change_energy,mean_abs_score_change_safety
+decision_max_qos_risk_for_irrigation_m20,decision.max_qos_risk_for_irrigation,-0.2,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+decision_max_qos_risk_for_irrigation_m10,decision.max_qos_risk_for_irrigation,-0.1,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+decision_max_qos_risk_for_irrigation_p10,decision.max_qos_risk_for_irrigation,0.1,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mode_agro_critical_m20,mode.agro_critical,-0.2,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mode_agro_critical_m10,mode.agro_critical,-0.1,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mode_agro_critical_p10,mode.agro_critical,0.1,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mode_energy_critical_m20,mode.energy_critical,-0.2,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mode_energy_critical_m10,mode.energy_critical,-0.1,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mode_energy_critical_p10,mode.energy_critical,0.1,2040,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

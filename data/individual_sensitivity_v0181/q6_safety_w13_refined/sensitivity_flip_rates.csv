@@ -1,0 +1,7 @@
+case_id,parameter,delta,n_paired_states,scenario_flip_rate,mode_flip_rate,proposed_action_flip_rate,selected_action_flip_rate,mean_abs_score_change_agro,mean_abs_score_change_qos,mean_abs_score_change_qoi,mean_abs_score_change_energy,mean_abs_score_change_safety
+w13_m10,w13,-0.1,600,0.0,0.0,0.0,0.03833333333333333,0.0,0.0,0.0,0.0,0.017616666666666655
+w13_m08,w13,-0.075,600,0.0,0.0,0.0,0.03833333333333333,0.0,0.0,0.0,0.0,0.013212499999999997
+w13_m05,w13,-0.05,600,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.008808333333333342
+w13_m02,w13,-0.025,600,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.004404166666666656
+w13_p05,w13,0.05,600,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.008808333333333342
+w13_p10,w13,0.1,600,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.017616666666666683

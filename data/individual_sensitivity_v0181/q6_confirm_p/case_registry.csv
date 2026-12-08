@@ -1,0 +1,4 @@
+case_id,parameter,family,delta,reference_value,perturbed_value
+NOMINAL,NOMINAL,nominal,0.0,,
+agro_stress_depletion_fraction_m10,agro.stress_depletion_fraction,agronomic_parameter,-0.1,0.65,0.5850000000000001
+agro_stress_depletion_fraction_p10,agro.stress_depletion_fraction,agronomic_parameter,0.1,0.65,0.7150000000000001

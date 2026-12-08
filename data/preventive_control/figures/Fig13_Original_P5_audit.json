@@ -1,0 +1,31 @@
+{
+  "source_sha256": "65b6ae212e4b26237da804ce111cc36b2cb69217c8a492ba5f3bf296ef6f9b5d",
+  "scenario": "q19_prospective",
+  "seeds": "880000–880059",
+  "n_seeds": 60,
+  "samples_per_arm": 17280,
+  "zones": [
+    "Z1",
+    "Z2"
+  ],
+  "thresholds_vwc": {
+    "Z1": 0.2433,
+    "Z2": 0.2411
+  },
+  "outcomes": {
+    "ABLATION_NO_PREVENTION": {
+      "crossing_trajectories_out_of_120": 40,
+      "mean_total_stress_zone_h_per_seed": 1.036111111111111,
+      "mean_water_l_per_seed": 1650.0,
+      "mean_energy_kj_per_seed": 594.0
+    },
+    "P5_ORIGINAL": {
+      "crossing_trajectories_out_of_120": 22,
+      "mean_total_stress_zone_h_per_seed": 0.48611111111111105,
+      "mean_water_l_per_seed": 1926.6666666666667,
+      "mean_energy_kj_per_seed": 693.6
+    }
+  },
+  "statistics": "Pointwise 95% Student-t CI across 60 independent seeds; per-zone curves",
+  "note": "Only the two article-reported arms are included in the distributed extract."
+}

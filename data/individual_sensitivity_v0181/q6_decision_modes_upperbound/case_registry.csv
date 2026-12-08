@@ -1,0 +1,11 @@
+case_id,parameter,family,delta,reference_value,perturbed_value
+NOMINAL,NOMINAL,nominal,0.0,,
+mode_agro_critical_m20,mode.agro_critical,mode_threshold,-0.2,0.85,0.68
+mode_agro_critical_m10,mode.agro_critical,mode_threshold,-0.1,0.85,0.765
+mode_agro_critical_p10,mode.agro_critical,mode_threshold,0.1,0.85,0.935
+mode_energy_critical_m20,mode.energy_critical,mode_threshold,-0.2,0.85,0.68
+mode_energy_critical_m10,mode.energy_critical,mode_threshold,-0.1,0.85,0.765
+mode_energy_critical_p10,mode.energy_critical,mode_threshold,0.1,0.85,0.935
+decision_max_qos_risk_for_irrigation_m20,decision.max_qos_risk_for_irrigation,decision_threshold,-0.2,0.9,0.7200000000000001
+decision_max_qos_risk_for_irrigation_m10,decision.max_qos_risk_for_irrigation,decision_threshold,-0.1,0.9,0.81
+decision_max_qos_risk_for_irrigation_p10,decision.max_qos_risk_for_irrigation,decision_threshold,0.1,0.9,0.9900000000000001

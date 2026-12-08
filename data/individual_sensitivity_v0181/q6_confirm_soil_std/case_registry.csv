@@ -1,0 +1,4 @@
+case_id,parameter,family,delta,reference_value,perturbed_value
+NOMINAL,NOMINAL,nominal,0.0,,
+score_qoi_soil_std_safe_vwc_m05,score.qoi.soil_std_safe_vwc,score_threshold,-0.05,0.01,0.0095
+score_qoi_soil_std_safe_vwc_m10,score.qoi.soil_std_safe_vwc,score_threshold,-0.1,0.01,0.009000000000000001

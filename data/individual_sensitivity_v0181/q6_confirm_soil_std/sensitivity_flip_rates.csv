@@ -1,0 +1,3 @@
+case_id,parameter,delta,n_paired_states,scenario_flip_rate,mode_flip_rate,proposed_action_flip_rate,selected_action_flip_rate,mean_abs_score_change_agro,mean_abs_score_change_qos,mean_abs_score_change_qoi,mean_abs_score_change_energy,mean_abs_score_change_safety
+score_qoi_soil_std_safe_vwc_m10,score.qoi.soil_std_safe_vwc,-0.1,6120,0.03790849673202614,0.02107843137254902,0.03545751633986928,0.026470588235294117,0.0005036622190743835,0.0,0.00399040388414763,0.0,0.0
+score_qoi_soil_std_safe_vwc_m05,score.qoi.soil_std_safe_vwc,-0.05,6120,0.01911764705882353,0.010130718954248366,0.01650326797385621,0.012254901960784314,0.00021170284505921567,0.0,0.0018530720987002312,0.0,0.0

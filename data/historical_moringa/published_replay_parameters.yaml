@@ -1,0 +1,41 @@
+﻿historical_replay:
+  purpose: methodological_documentation_only
+  crop: Moringa oleifera
+  number_of_zones: 1
+  start_date: "2020-02-01"
+  end_date: "2024-04-30"
+  calendar_days: 1551
+  decision_period_s: 300
+  opportunities_per_day: 288
+  total_decision_opportunities: 446688
+  minimum_confidence: 0.18
+  decision_deadline_s: 30
+  configured_inference_time_s: 0.90
+  measured_end_to_end_latency: false
+  freshness_limits_s:
+    soil_sensor: 900
+    ETc: 21600
+    NDVI: 172800
+  temporal_alignment:
+    reception_time: modeled
+    age_reference: production_time
+  daily_availability:
+    cps_criterion: at_least_one_accepted_decision
+    local_reference_criterion: at_least_one_station_record
+    local_reference_is_proxy: true
+    local_reference_confidence_threshold: null
+    local_reference_deadline_s: null
+  rolling_window:
+    days: 12
+    min_periods: 1
+    include_missing_calendar_days: true
+    reference_levels: [0.85, 0.60]
+  reported_aggregate_results:
+    accepted_cps_opportunities: 232434
+    available_cps_days: 1494
+    available_local_reference_days: 902
+    cps_opportunity_availability_pct: 52.03
+    cps_daily_availability_pct: 96.32
+    local_reference_daily_availability_pct: 58.16
+  raw_observations_distributed: false
+  independent_numerical_reproduction_supported: false

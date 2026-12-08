@@ -1,0 +1,150 @@
+{
+  "duration_s": 604800,
+  "decision_period_s": 300,
+  "deadline_s": 30.0,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "zones": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "network_simulations": 20,
+  "evaluation_rows": 1128400,
+  "external_calendars": "EXACT_PILOT_REUSE",
+  "context_priority": [
+    "B3",
+    "B2",
+    "A1"
+  ],
+  "external_data": "SYNTHETIC",
+  "inference_latency": "CONFIGURED_NOT_MEASURED",
+  "parameters": {
+    "campaign": "C_and_C_Outage",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "loads": [
+      1,
+      2,
+      5,
+      10,
+      30
+    ],
+    "zones": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duration_s": 3600.0,
+    "decision_period_s": 300.0,
+    "decision_deadline_s": 30.0,
+    "minimum_confidence": 0.18,
+    "outage_start_s": 900.0,
+    "outage_end_s": 2400.0,
+    "fusion_scenario": "A1",
+    "source_parameters": {
+      "IOT": {
+        "r0": 0.98,
+        "decay": 0.0025,
+        "variance_scale": 0.0004,
+        "max_aoi": 900,
+        "prior": 0.6,
+        "std": 0.006,
+        "period": 300,
+        "latency": 1
+      },
+      "NDVI": {
+        "r0": 0.84,
+        "decay": 2e-06,
+        "variance_scale": 0.0025,
+        "max_aoi": 172800,
+        "prior": 0.2,
+        "std": 0.018,
+        "period": 21600,
+        "latency": 1800
+      },
+      "MODEL": {
+        "r0": 0.9,
+        "decay": 5e-05,
+        "variance_scale": 0.0016,
+        "max_aoi": 21600,
+        "prior": 0.2,
+        "std": 0.012,
+        "period": 1800,
+        "latency": 30
+      }
+    },
+    "initial_soil": [
+      0.29,
+      0.205,
+      0.27,
+      0.28,
+      0.28,
+      0.26,
+      0.27
+    ],
+    "drying_rate": [
+      0.03,
+      0.085,
+      0.035,
+      0.03,
+      0.03,
+      0.04,
+      0.03
+    ],
+    "sensor_multiplier": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "satellite_available": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "inference_latency_s": {
+      "SENSOR_ONLY": 0.2,
+      "FULL_CPS": 0.9
+    },
+    "statistical_unit": "seed",
+    "confidence_interval": "Student t, 95%",
+    "outage_type": "post-processing reception masking",
+    "agronomic_sources": "synthetic"
+  }
+}

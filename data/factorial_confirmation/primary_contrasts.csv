@@ -1,0 +1,3 @@
+scenario,interaction,unit,mean,lo95,hi95,lo97_5,hi97_5,seeds
+water_stress,p:sigma,L,6.666666666666667,-10.0,25.0,-12.520833333333327,26.666666666666668,60
+valve_failure,p:w,s,80.0,45.0,120.0,40.0,125.0,60

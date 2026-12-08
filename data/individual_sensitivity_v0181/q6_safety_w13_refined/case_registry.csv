@@ -1,0 +1,8 @@
+case_id,parameter,family,delta,reference_value,perturbed_value
+NOMINAL,NOMINAL,nominal,0.0,,
+w13_m02,w13,score_weight,-0.025,0.7,0.6825
+w13_m05,w13,score_weight,-0.05,0.7,0.6649999999999999
+w13_m08,w13,score_weight,-0.075,0.7,0.6475
+w13_m10,w13,score_weight,-0.1,0.7,0.63
+w13_p05,w13,score_weight,0.05,0.7,0.735
+w13_p10,w13,score_weight,0.1,0.7,0.77

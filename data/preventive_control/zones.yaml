@@ -1,0 +1,5 @@
+zones:
+  Z1:
+    theta_stress: 0.2433
+  Z2:
+    theta_stress: 0.2411

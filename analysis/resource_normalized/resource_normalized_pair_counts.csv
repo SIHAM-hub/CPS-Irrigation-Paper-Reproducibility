@@ -1,0 +1,3 @@
+scenario,n_pairs,deficit_reduced,deficit_reduced_without_more_water
+water_stress,20,20,7
+combined_faults,20,20,0

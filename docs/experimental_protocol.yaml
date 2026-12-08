@@ -1,0 +1,37 @@
+# Documentary campaign index, not executable controller configuration.
+main_campaign:
+  engine_version: '0.18.3'
+  seeds: {first: 710000, last: 710019}
+  archived_runs: 900
+  scenarios: [nominal, congestion, water_stress, valve_failure, combined_faults]
+functional_ablation:
+  engine_version: '0.18.3'
+  archived_runs: 120
+  scenarios: [water_stress, combined_faults]
+  variants: [FULL_CPS, ABLATION_NO_FUSION, ABLATION_NO_PREVENTION]
+  seeds: {first: 710000, last: 710019}
+domain_ablation:
+  engine_version: '0.18.3'
+  archived_runs: 200
+  seeds: {first: 730000, last: 730019}
+  domains: [AoI, QoS, QoI, Energy, Safety]
+individual_sensitivity:
+  engine_version: '0.18.1'
+  archived_runs: 21720
+  campaign_count: 12
+  settings_source: data/individual_sensitivity_v0181 case_registry.csv files
+factorial_sensitivity:
+  pilot: {first_seed: 710000, last_seed: 710019, archived_runs: 2240}
+  confirmation: {first_seed: 940000, last_seed: 940059, archived_runs: 6720}
+  configurations_per_scenario_seed: 28
+  scenarios: [congestion, water_stress, valve_failure, combined_faults]
+  p_levels: [0.585, 0.650, 0.715]
+  w13_levels: [0.6475, 0.665, 0.700]
+  sigma_levels: [0.009, 0.0095, 0.010]
+original_p5:
+  seeds: {first: 880000, last: 880059}
+  archived_runs: 120
+  duration_s: 43200
+  decision_period_s: 300
+  zones: [Z1, Z2]
+  variants: [P5_ORIGINAL, ABLATION_NO_PREVENTION]

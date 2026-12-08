@@ -1,0 +1,23 @@
+{
+  "duration_s": 604800,
+  "decision_period_s": 300,
+  "deadline_s": 30.0,
+  "seed": 1,
+  "context_priority": [
+    "B3",
+    "B2",
+    "A1"
+  ],
+  "network_metrics_scope": "TELEMETRY",
+  "external_data": "SYNTHETIC_CALENDARS",
+  "ndvi_acquisition_interval_days": 5,
+  "ndvi_delivery_latency_s": 1800,
+  "model_input_max_age_s": 86400,
+  "model_input_availability_delay_s": 0,
+  "model_output_period_s": 1800,
+  "model_output_delivery_latency_s": 30,
+  "missed_input_days": [
+    3
+  ],
+  "inference_latency": "CONFIGURED_NOT_MEASURED"
+}
